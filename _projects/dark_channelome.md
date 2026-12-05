@@ -7,8 +7,7 @@ importance: 1
 category: research
 ---
 
-**Funding:** **UKRI BBSRC Pioneer Award** (2026–2028, Sole PI: Dr. Wojciech Kopec)  
-**Status:** **We are hiring!** We currently have an open **Postdoctoral Research Associate (PDRA)** position in London to lead this work — please contact [w.kopec@qmul.ac.uk](mailto:w.kopec@qmul.ac.uk) for informal inquiries.
+**Funding:** **UKRI BBSRC Pioneer Award** (2026–2028, Sole PI: Dr. Wojciech Kopec)
 
 ---
 

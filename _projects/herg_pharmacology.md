@@ -2,6 +2,7 @@
 layout: page
 title: "hERG Ion Permeation & Cardiac-Safety Pharmacology"
 description: "Computational electrophysiology and ML-assisted prediction of small-molecule inhibition and activation of the hERG potassium channel (Led by Ivan Manoza)."
+img: assets/img/herg-toc.jpg
 importance: 2
 category: research
 related_publications: true
@@ -12,6 +13,15 @@ related_publications: true
 **Preprint:** [Manoza, Gapsys & Kopec, *bioRxiv* (Oct 2026)](https://www.biorxiv.org/content/10.64898/2026.10.21.760785v1)
 
 ---
+
+<div class="row justify-content-sm-center">
+  <div class="col-sm-12 mt-3 mt-md-0">
+    {% include figure.liquid loading="eager" path="assets/img/herg-toc.jpg" title="Computational Electrophysiology Assay of hERG Modulation" class="img-fluid rounded z-depth-1" zoomable=true %}
+  </div>
+</div>
+<div class="caption">
+  Atomistic computational electrophysiology of the hERG potassium channel under transmembrane voltage (+300 mV), capturing baseline ion permeation (Apo), conductance enhancement by the fenestration activator PD-118057, and pore blockade by the classical inhibitor Astemizole.
+</div>
 
 ### Scientific Background
 
