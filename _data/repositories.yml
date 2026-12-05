@@ -1,14 +1,44 @@
-github_users:
-  - torvalds
-  - alshedivat
+github_org: Kopec-Lab
 
-repo_description_lines_max: 2
+repos:
+  - name: membrane-potential-tool
+    owner: Kopec-Lab
+    url: https://github.com/Kopec-Lab/membrane-potential-tool
+    description: "Fourier-space calculation of electrostatic membrane potential profiles from MD trajectories, avoiding periodic-boundary integration artifacts in classical gmx potential workflows."
+    tags: [Python, GROMACS, Biophysics]
+    extra_label: Technical write-up
+    extra_url: /blog/2026/membrane-potential-gmx/
 
-github_repos:
-  - alshedivat/al-folio
-  - jekyll/jekyll
-  - twbs/bootstrap
-  - jquery/jquery
-  - FortAwesome/Font-Awesome
-  - mathjax/MathJax
-  - jpswalsh/academicons
+  - name: Living-teaching-wiki-template
+    owner: Kopec-Lab
+    url: https://github.com/Kopec-Lab/Living-teaching-wiki-template
+    description: "Git-versioned, LLM-operated teaching knowledge base template with agent rules (AGENTS.md), live-poll ingestion, synthetic SIM101 demo, and zero-dependency Python structural linter."
+    tags: [Python, LLM Workflows, Education]
+    extra_label: Teaching page
+    extra_url: /teaching/
+
+  - name: cmd-viewer
+    owner: Kopec-Lab
+    url: https://github.com/Kopec-Lab/cmd-viewer
+    description: "Terminal-first molecular dynamics trajectory viewer for rapid visual inspection on local machines and remote HPC clusters without GUI or OpenGL overhead (pip install cmd-viewer)."
+    tags: [Python, PyPI, CLI, MD]
+
+  - name: gplot
+    owner: Kopec-Lab
+    url: https://github.com/Kopec-Lab/gplot
+    description: "Lightweight command-line plotting tool for fast inspection of GROMACS simulation outputs and time-series data."
+    tags: [Python, GROMACS, CLI]
+
+  - name: ion-permeation-analyzer
+    owner: Kopec-Lab
+    url: https://github.com/Kopec-Lab/ion-permeation-analyzer
+    description: "Analysis utilities for detecting, counting, and characterizing ion permeation events in computational electrophysiology MD trajectories."
+    tags: [Python, Ion Channels, MD]
+
+  - name: Charge_Scaling_in_Potassium_Channel_Simulations_paper
+    owner: deGrootLab
+    url: https://github.com/deGrootLab/Charge_Scaling_in_Potassium_Channel_Simulations_paper
+    description: "ECC charge-scaled topologies, radius-corrected ion Lennard-Jones parameters (CHARMM36m & Amber14sb-S3), and GROMACS simulation setups from Hui et al., PNAS (2025)."
+    tags: [GROMACS, Force Fields, ECC]
+    extra_label: Project page
+    extra_url: /projects/ecc_force_field/

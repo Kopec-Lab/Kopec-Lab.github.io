@@ -21,7 +21,9 @@ social: true # includes social icons at the bottom of the page
 
 ---
 
-We are a group of computational biophysicists, focusing on Molecular Dynamics (MD) based Computational Electrophysiology simulations of ion channels. The overall goal is to understand these molecular machines and ion transport on the molecular level, and help designing small molecule modulators of ion channels. Other areas of interest include interactions of small and large molecules with lipid membranes and intrinsic membrane properties. You'll find here information about current projects, team members, publications, code and more.
+We are a computational biophysics and AI-for-science research group at Queen Mary University of London, investigating ion channels, lipid membranes, and small-molecule drug modulation. Combining atomistic **Molecular Dynamics (MD)**, **Computational Electrophysiology**, force-field development, and frontier **machine-learning & structure-prediction** methods (such as AlphaFold and active learning), we aim to understand how ion channels operate at the molecular level, discover previously uncharacterized channels (*the Dark Channelome*), and improve pharmacological safety and drug design—working closely with experimental structural biology, electrophysiology, and pharmaceutical R&D partners.
+
+Explore our [research projects](/projects/), [team](/people/), [publications](/publications/), [open-source code](/repositories/), [teaching](/teaching/), and [blog](/blog/) below.
 
 <div style="display: flex; gap: 12px; margin: 24px 0; justify-content: center; align-items: center;">
   <div style="flex: 1;">
