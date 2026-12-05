@@ -72,10 +72,10 @@ og_image: # The site-wide (default for all links) Open Graph preview image
 
 
 github_username: Kopec-Lab
-linkedin_username: wojciech_kopec
+linkedin_username: wojciechkopec
 orcid_id: 0000-0001-8801-9563
 research_gate_profile: Wojciech_Kopec
-scholar_userid: oqIgLaIAAAAJ&hl # your Google Scholar ID
+scholar_userid: oqIgLaIAAAAJ # your Google Scholar ID
 youtube_id: 9000nin
 
 contact_note: >
@@ -160,7 +160,7 @@ announcements:
   limit: 5 # leave blank to include all the news in the `_news` folder
 
 latest_posts:
-  enabled: false
+  enabled: true
   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 3 # leave blank to include all the blog posts
 
@@ -268,8 +268,8 @@ display_categories: [] # these categories will be displayed on the front page of
 # -----------------------------------------------------------------------------
 
 scholar:
-  last_name: [Einstein]
-  first_name: [Albert, A.]
+  last_name: [Kopec]
+  first_name: [Wojciech, W.]
 
   style: apa
   locale: en

@@ -5,7 +5,7 @@ permalink: /projects/
 description: Current and past projects in our lab
 nav: true
 nav_order: 4
-display_categories: [work, fun]
+display_categories: [research]
 horizontal: false
 ---
 

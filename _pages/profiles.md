@@ -2,9 +2,9 @@
 layout: profiles
 permalink: /people/
 title: people
-description: current and previous lab members
-nav: false
-nav_order: 7
+description: Current and past members of the lab
+nav: true
+nav_order: 2
 profiles:
   - align: right
     image: wk.jpeg
